@@ -1,21 +1,21 @@
-# 天天Tien Studio V2.0.0
+# 天天Tien Studio V2.0.1
 
 > **专为直播翻唱、录音棚与现场练歌打造的 Windows 专业三轨分轨监听 & Studio Pro 联动工作室**
 
-[![Download Release](https://img.shields.io/badge/Download-天天Tien%20Studio%20V2.0.0-18181B?style=for-the-badge)](https://github.com/life0129/TienStudio/releases/latest)
+[![Download Release](https://img.shields.io/badge/Download-天天Tien%20Studio%20V2.0.1-18181B?style=for-the-badge)](https://github.com/life0129/TienStudio/releases/latest)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-09090B?style=for-the-badge)
 
 ---
 
 ### 界面预览
 
-![天天Tien Studio V2.0.0 主界面](./preview_main.png)
+![天天Tien Studio V2.0.1 主界面](./preview_main.png)
 
 ![网易云式歌词提词与精准进度条](./preview_lyrics.png)
 
 ---
 
-### V2.0.0 核心功能亮点
+### V2.0.1 核心功能亮点
 
 - **48kHz / 24-bit 三轨同步混音与局部精修**
   - 独立控制 **INST（伴奏）/ LV（主唱）/ BV（和声）**，支持一键 `M` 静音、`S` 独奏、主唱 **25% 伴唱音量** 快捷切换。
@@ -33,7 +33,7 @@
 
 ### 下载与安装
 
-前往 **[Releases 页面](https://github.com/life0129/TienStudio/releases/latest)** 下载 **`天天Tien Studio V2.0.0.exe`**，双击即可运行（无需配置 Python 环境）。
+前往 **[Releases 页面](https://github.com/life0129/TienStudio/releases/latest)** 下载 **`天天Tien Studio V2.0.1.exe`**，双击即可运行（无需配置 Python 环境）。
 
 ---
 
